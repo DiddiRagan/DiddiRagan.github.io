@@ -73,7 +73,7 @@
     margin-bottom: 8px;
   }
 
-  .photo {
+  /* .photo {
     float: right;
     width: 150px;
     height: 150px;
@@ -85,7 +85,19 @@
     line-height: 150px;
     font-size: 13px;
     color: #777777;
-  }
+  } */
+
+  .photo {
+  float: right;
+  width: 150px;
+  height: 200px;            /* taller than wide suits a portrait photo */
+  object-fit: cover;        /* fills the box without stretching */
+  object-position: top;     /* keeps the top (face/head) in frame */
+  image-orientation: from-image;  /* respects the phone's rotation data */
+  margin-left: 20px;
+  margin-bottom: 10px;
+  border: 1px solid #999999;
+}
 
   footer {
     margin-top: 50px;
